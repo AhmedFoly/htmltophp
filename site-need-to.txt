@@ -1,0 +1,18 @@
+config.php - لا يوجد ملف إعدادات مركزي (DB, site settings, SMTP)
+mail() مشاكل - ما في Content-Type: text/plain; charset=UTF-8 في الهيدرز، عربي مش هيرسل صح
+لا يوجد CSRF protection - فورم الاتصال معرض لهجوم
+لا يوجد CAPTCHA - الفورم ممكن يتخترق بـ spam bots
+لا يوجد قاعدة بيانات MySQL - المقالات والخدمات hardcoded مش dynamic
+novalidate في contact.php - بيلغي validation المتصفح نهائياً
+لا يوجد 404.php - ولا redirect للأخطاء
+لا يوجد .htaccess - لـ URL rewriting وحماية
+لا يوجد robots.txt ولا sitemap.xml
+لا يوجد single.php - كل مقالة ما لها صفحة منفصلة
+Active link في JS معطل - script.js بيشتغل على #id والناف لينك على .php فالسكرول ما يشتغلش
+لا يوجد JSON-LD - structured data للـ SEO
+لا يوجد lazy loading - للصور والمحتوى
+Open Graph image مفقود - og:image في الهيدر
+HTML files مكررة - ممكن تسبب confusion (index.html و index.php)
+لا يوجد favicon
+ما في validate JS أمامي - الـ validation موجود PHP بس
+السكريبتات في footer.php hardcoded - لو عايز تتحكم فيها من صفحة لصفحة صعب

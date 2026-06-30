@@ -1,0 +1,4 @@
+[19-Jun-2026 16:38:36 UTC] PHP Parse error:  syntax error, unexpected token "\" in phar://D:/xampp/php/wp-cli.phar/vendor/wp-cli/eval-command/src/Eval_Command.php(39) : eval()'d code on line 1
+[23-Jun-2026 20:29:15 UTC] PHP Warning:  mysqli_real_connect(): (HY000/2002): No connection could be made because the target machine actively refused it in D:\xampp\htdocs\htmltophp\wp-includes\class-wpdb.php on line 1988
+[23-Jun-2026 20:30:49 UTC] Automatic updates starting...
+[23-Jun-2026 20:30:52 UTC] Automatic updates complete.
